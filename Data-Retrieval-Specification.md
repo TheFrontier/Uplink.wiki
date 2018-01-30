@@ -1,1 +1,1 @@
-# This page describes how the client mod retrieves data that will be displayed in their rich presence.
+### This page describes how the client mod retrieves data that will be displayed in their rich presence.
