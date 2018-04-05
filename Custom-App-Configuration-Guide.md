@@ -27,3 +27,7 @@
 - `state-default`: The default icon when loading the game for example.
 - `state-unknown-server`: The icon shown when there is no asset for a server.
 - `server-<ip (. replaced with _)>`: All servers that players connect to directly (no proxied).
+
+Example server ip:
+- Actual: mc.hypixel.net
+- Asset: server-mc_hypixel_net
