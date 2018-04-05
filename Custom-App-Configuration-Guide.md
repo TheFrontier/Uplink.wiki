@@ -1,8 +1,6 @@
-# Custom App Configuration Guide
-
 **Note: This guide is mostly intended for server owners who have their own mod launchers.**
 
-## Custom Discord Apps
+# Custom Discord Apps
 
 ### 1. Go here: https://discordapp.com/developers/applications/me (login if needed).
 
@@ -18,7 +16,7 @@
 ### 5. When on the next page, scroll down until you see "Rich Presence", and click the Enable button:
 ![](https://imgur.com/US1nTQP.png)
 
-## Uploading Assets
+# Uploading Assets
 
 ### Scroll down to this section of your Custom App page.
 ![](https://imgur.com/mN8sKOW.png)
