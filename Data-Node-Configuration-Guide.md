@@ -44,6 +44,6 @@ Example Small Icon Data file:
 ]
 ```
 
-- `uid`: A (preferably) UUID that uniquely matches this node, which you then set as the `smallDataUid` in the [Mod config](https://github.com/TheFrontier/Uplink/wiki/Mod-Configuration-Guide).
+- `uid`: A (preferably) UUID that uniquely matches this node, which you then set as the `smallDataUid` in the [Mod Configuration](https://github.com/TheFrontier/Uplink/wiki/Mod-Configuration-Guide).
 - `key`: The name of the asset that was uploaded to the Discord Bot App.
 - `name`: The text to display when the icon is hovered over (such as a modpack).
