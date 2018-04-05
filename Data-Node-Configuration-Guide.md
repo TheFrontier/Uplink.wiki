@@ -42,6 +42,7 @@ Example Small Icon Data file:
     "name": "FTB Direwolf20 1.12"
   }
 ]
+```
 
 - `uid`: A (preferably) UUID that uniquely matches this node, which you then set as the `smallDataUid` in the Mod config.
 - `key`: The name of the asset that was uploaded to the Discord Bot App.
