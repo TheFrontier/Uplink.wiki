@@ -31,3 +31,6 @@
 Example server ip:
 - Actual: mc.hypixel.net
 - Asset: server-mc_hypixel_net
+
+### Visual Steps
+![](https://imgur.com/DLb6ulh.png)
